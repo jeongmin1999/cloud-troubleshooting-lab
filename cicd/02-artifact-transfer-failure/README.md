@@ -1,4 +1,4 @@
-# GitHub Actions Job 간 Artifact 전달 실패
+# GitHub Actions Job 간 Artifact 전달 실패.
 
 - 실습일: 2026.12.27
 - 출처: Self-Lab
